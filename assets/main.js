@@ -1,7 +1,7 @@
 /* SokMok – main.js */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const P={phone:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',pin:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>',clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',users:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',dollar:'<path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',arrow:'<path d="M5 12h14M12 5l7 7-7 7"/>',check:'<path d="M20 6 9 17l-5-5"/>',box:'<path d="M21 16V8l-9-5-9 5v8l9 5z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/>',truck:'<path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>'};
-Object.assign(P,{img:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',down:'<path d="m6 9 6 6 6-6"/>',chat:'<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',up:'<path d="m18 15-6-6-6 6"/>',star:'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>'});
+Object.assign(P,{send:'<path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/>',img:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',down:'<path d="m6 9 6 6 6-6"/>',chat:'<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',up:'<path d="m18 15-6-6-6 6"/>',star:'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>'});
 const FL={"VN": "<svg viewBox=\"0 0 30 20\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"30\" height=\"20\" fill=\"#da251d\"/><polygon points=\"15.00,4.60 16.41,8.66 20.71,8.75 17.28,11.34 18.53,15.45 15.00,13.00 11.47,15.45 12.72,11.34 9.29,8.75 13.59,8.66\" fill=\"#ffde00\"/></svg>", "KH": "<svg viewBox=\"0 0 30 20\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"30\" height=\"20\" fill=\"#032ea1\"/><rect y=\"5\" width=\"30\" height=\"10\" fill=\"#e00025\"/><g fill=\"#fff\"><rect x=\"9\" y=\"12.4\" width=\"12\" height=\"1.6\"/><rect x=\"10.2\" y=\"10.4\" width=\"9.6\" height=\"2\"/><rect x=\"13.7\" y=\"7.2\" width=\"2.6\" height=\"3.2\"/><rect x=\"11\" y=\"8.6\" width=\"1.8\" height=\"1.9\"/><rect x=\"17.2\" y=\"8.6\" width=\"1.8\" height=\"1.9\"/><polygon points=\"15,5.2 16.3,7.3 13.7,7.3\"/></g></svg>", "LA": "<svg viewBox=\"0 0 30 20\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"30\" height=\"20\" fill=\"#ce1126\"/><rect y=\"5\" width=\"30\" height=\"10\" fill=\"#002868\"/><circle cx=\"15\" cy=\"10\" r=\"4\" fill=\"#fff\"/></svg>", "TH": "<svg viewBox=\"0 0 30 20\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"30\" height=\"20\" fill=\"#a51931\"/><rect y=\"3.33\" width=\"30\" height=\"13.34\" fill=\"#f4f5f8\"/><rect y=\"6.67\" width=\"30\" height=\"6.66\" fill=\"#2d2a4a\"/></svg>"};const fl=c=>FL[c]?'<i class="fi">'+FL[c]+'</i>':'';
 const ic=n=>'<svg class="i" viewBox="0 0 24 24">'+P[n]+'</svg>';
 $$('[data-ic]').forEach(e=>e.outerHTML=ic(e.dataset.ic));
@@ -82,7 +82,7 @@ fg.forEach((f,i)=>f.addEventListener('click',()=>{if(f.classList.contains('top')
 const h=document.createElement('div');h.className='hint';h.textContent='Bấm vào ảnh để phóng to';pc.appendChild(h);
 setInterval(()=>{if(Date.now()>lock&&!document.hidden)top(cur+1)},3800);setTimeout(()=>top(0),1800);
 const pgs=$('.pg');if(pgs&&matchMedia('(hover:hover) and (min-width:1000px)').matches){pgs.addEventListener('mousemove',e=>{const r=pgs.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;fg.forEach((f,i)=>{const d=(i+1)*9;f.style.setProperty('--tx',(-x*d)+'px');f.style.setProperty('--ty',(-y*d)+'px')})});pgs.addEventListener('mouseleave',()=>fg.forEach(f=>{f.style.setProperty('--tx','0px');f.style.setProperty('--ty','0px')}))}}
-if(fab){const tip=document.createElement('div');tip.className='tip';tip.innerHTML='Cần tư vấn nhanh?<b>Chat Zalo ngay →</b>';fab.appendChild(tip);let seen=0;try{seen=sessionStorage.getItem('tip')}catch(e){}
+if(fab){const tip=document.createElement('div');tip.className='tip';tip.innerHTML='Cần tư vấn nhanh?<b>Chat Zalo hoặc Telegram →</b>';fab.appendChild(tip);let seen=0;try{seen=sessionStorage.getItem('tip')}catch(e){}
 tip.onclick=()=>open('https://zalo.me/0981491456','_blank');
 if(!seen){setTimeout(()=>{tip.classList.add('show');try{sessionStorage.setItem('tip','1')}catch(e){}},4000);setTimeout(()=>tip.classList.remove('show'),11000)}}
 
@@ -114,4 +114,17 @@ if(!seen){setTimeout(()=>{tip.classList.add('show');try{sessionStorage.setItem('
       d.innerHTML='<span class="fpole"></span><span class="fflag">'+flagEl(c)+'</span><svg class="ftk"><use href="#tr"/></svg>';
       fw.appendChild(d)});
   });
+})();
+
+// ===== v10: Telegram, trạng thái online, báo giá nhanh =====
+(function(){
+  const vn=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Ho_Chi_Minh'})),d=vn.getDay(),h=vn.getHours(),on=d>=1&&d<=6&&h>=8&&h<18;
+  $$('.cta2 h3').forEach(h3=>{const s=document.createElement('span');s.className='st'+(on?' on':'');s.innerHTML='<i></i>'+(on?'Đang online · gọi hoặc nhắn là có người tư vấn':'Ngoài giờ làm việc · nhắn Zalo/Telegram, SokMok phản hồi đầu giờ');h3.parentNode.insertBefore(s,h3)});
+  const tb=$('.fab .tip b');if(tb&&!on)tb.textContent='Để lại tin nhắn Zalo/Telegram →';
+  const q=$('.qq');if(!q)return;
+  const toast=t=>{let e=$('.toast');if(!e){e=document.createElement('div');e.className='toast';document.body.appendChild(e)}e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),3800)};
+  q.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;
+    const m='Chào SokMok, tôi cần báo giá tuyến '+$('#qr').value+'.'+($('#qh').value?' Loại hàng: '+$('#qh').value+'.':'')+($('#qw').value?' Số lượng: '+$('#qw').value+'.':'');
+    try{navigator.clipboard.writeText(m);toast('Đã sao chép nội dung. Dán vào khung chat để gửi nhé!')}catch(x){toast(m)}
+    open(b.dataset.q==='tg'?'https://t.me/+84981491456':'https://zalo.me/0981491456','_blank')});
 })();
