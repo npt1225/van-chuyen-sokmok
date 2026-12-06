@@ -977,3 +977,219 @@ h1,h2,h3,h4{overflow-wrap:break-word}
 .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(max-width:860px){.qq{grid-template-columns:1fr;gap:22px}}
 @media(prefers-reduced-motion:reduce){.fab .tg:before,.tgb:after,.qq:before,.st i{animation:none}}
+
+/* =====================================================================
+   v11: Hotline Việt Nam (đỏ) · Campuchia (xanh dương) · Zalo VN (xanh Zalo)
+   ===================================================================== */
+:root{--khb:#0b3bd6;--khb2:#06228a;--kh:#0b3bd6;--zlb:#0068ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--kh:#8fb0ff}}
+:root[data-theme="dark"]{--kh:#8fb0ff}
+.kh-grad{background:linear-gradient(135deg,#2f63ff,var(--khb2))}
+
+/* ---- chip quốc gia (cờ + mã nước) trong nút ---- */
+.nchip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 4px;margin:0 3px;border-radius:99px;background:rgba(255,255,255,.22);font-style:normal;font-size:.74em;font-weight:800;letter-spacing:.06em;line-height:1.2;vertical-align:middle}
+.nchip .fi{display:block;margin:0;width:21px;height:15px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.75)}
+.btn.bw .nchip,.btn.bo .nchip{background:rgba(216,15,30,.1)}
+.btn.bw .nchip .fi,.btn.bo .nchip .fi{box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+.btn.bo.kh .nchip,.btn.bw.kh .nchip{background:rgba(11,59,214,.12)}
+.btn.bo:hover .nchip{background:rgba(255,255,255,.25)}
+.btn .nchip:first-child{margin-left:0}
+
+/* ---- nút gọi Campuchia: tông xanh dương, tách bạch với đỏ (VN) ---- */
+.btn.bp.kh{background:linear-gradient(135deg,#2f63ff,var(--khb2));box-shadow:0 10px 26px rgba(11,59,214,.38)}
+.btn.bw.kh{color:var(--khb2)}
+.btn.bo.kh{border-color:var(--khb);color:var(--kh)}
+.btn.bo.kh:hover{background:var(--khb);color:#fff}
+/* nút Zalo: xanh Zalo */
+.btn.bo.zl{border-color:var(--zlb);color:var(--zlb)}
+.btn.bo.zl:hover{background:var(--zlb);color:#fff}
+.btn.bl.zl:hover{color:var(--zlb)}
+.btn.zl .nchip{background:rgba(0,104,255,.12)}
+.btn.bl.zl .nchip{background:rgba(255,255,255,.22)}
+.btn.bl.zl:hover .nchip{background:rgba(0,104,255,.12)}
+.btn.bo.zl:hover .nchip{background:rgba(255,255,255,.25)}
+.xr-zl .nchip{margin-right:0}
+.xr-stat .nchip{background:rgba(255,255,255,.25);font-size:.78em}
+
+/* ---- link số điện thoại trong đoạn văn ---- */
+a.tel-in{font-weight:800;text-decoration:none;white-space:nowrap;border-bottom:2px solid currentColor;transition:.2s}
+a.tel-in:hover{opacity:.8}
+a.tel-in.vn{color:var(--r)}
+a.tel-in.kh{color:var(--kh)}
+a.tel-in.zl{color:var(--zlb)}
+a.tel-in.vn:before,a.tel-in.kh:before{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:99px;font-size:.7em;font-weight:800;letter-spacing:.06em;color:#fff;vertical-align:.14em;background:var(--r)}
+a.tel-in.vn:before{content:"VN"}
+a.tel-in.kh:before{content:"KH";background:var(--khb)}
+
+/* ---- Header: 2 hotline xếp dọc ---- */
+.hl{display:flex;flex-direction:column;gap:5px;flex:none}
+.hl-a{position:relative;display:flex;align-items:center;gap:8px;padding:4px 16px 4px 5px;border-radius:99px;color:#fff;font-weight:800;font-size:clamp(12.5px,.98vw,16px);line-height:1.2;white-space:nowrap;transition:transform .25s,box-shadow .25s}
+.hl-a.vn{background:linear-gradient(135deg,var(--r),var(--r2));box-shadow:0 6px 16px rgba(216,15,30,.34)}
+.hl-a.kh{background:linear-gradient(135deg,#2f63ff,var(--khb2));box-shadow:0 6px 16px rgba(11,59,214,.34)}
+.hl-a:hover{transform:translateY(-2px)}
+.hl-a .fi{display:block;margin:0;width:27px;height:19px;border-radius:4px;box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+.hl-a svg.i{display:none}
+.hl-c{font-size:.78em;font-weight:800;letter-spacing:.08em;opacity:.85;padding-right:2px;border-right:1px solid rgba(255,255,255,.4);padding-right:8px}
+header.scr .hl{gap:3px}
+header.scr .hl-a{padding-top:2px;padding-bottom:2px}
+@media(max-width:1040px){
+  .hl{flex-direction:row;gap:9px;margin-left:auto;margin-right:2px}
+  .hl-a{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%}
+  .hl-a .hl-n,.hl-a .hl-c{display:none}
+  .hl-a svg.i{display:block;width:20px;height:20px}
+  .hl-a .fi{position:absolute;right:-5px;bottom:-4px;width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 2px #fff,0 2px 5px rgba(0,0,0,.25)}
+  header.scr .hl-a{padding:0}
+}
+@media(max-width:700px){.hl-a{width:40px;height:40px}.hl{gap:8px}}
+
+/* ---- Menu mobile: 3 thẻ liên hệ nhanh ---- */
+.ov .ovc{display:grid;gap:10px;margin-top:6px;padding-bottom:6px;opacity:0;transform:translateY(28px) scale(.96);transition:opacity .3s,transform .3s}
+.ov.o .ovc{opacity:1;transform:none;transition:opacity .45s,transform .6s cubic-bezier(.2,.9,.25,1.15);transition-delay:calc(.16s + var(--i,0)*.065s)}
+.ovc-h{display:flex;align-items:center;gap:10px;padding:2px 6px;font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.ovc-h:before{content:"";width:9px;height:9px;border-radius:50%;background:#2ee66b;box-shadow:0 0 0 4px rgba(46,230,107,.25)}
+.ov a.ovc-a{display:flex;align-items:center;gap:14px;padding:11px 14px 11px 11px;border-radius:20px;background:#fff;color:#1b1416;box-shadow:0 14px 30px rgba(40,0,6,.32);transition:transform .25s}
+.ov a.ovc-a:active{transform:scale(.97)}
+.ovc-ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;background:linear-gradient(135deg,var(--r),var(--r2))}
+.ovc-ic svg{width:23px;height:23px}
+.ovc-a.kh .ovc-ic{background:linear-gradient(135deg,#2f63ff,var(--khb2))}
+.ovc-a.zl .ovc-ic{background:linear-gradient(135deg,#2f8bff,#0050d6)}
+.ovc-t{flex:1;min-width:0}
+.ovc-t small{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#6b5a5e;white-space:nowrap}
+.ovc-t small .fi{margin:0;width:22px;height:15px;flex:none}
+.ovc-t b{display:block;margin-top:2px;font-size:21px;font-weight:800;color:var(--r2);letter-spacing:.01em}
+.ovc-a.kh .ovc-t b{color:var(--khb2)}
+.ovc-a.zl .ovc-t b{color:#0050d6}
+.ovc-a>svg.i{width:20px;height:20px;color:#bba5a9;flex:none}
+@media(max-width:360px){.ovc-t small{font-size:10.5px}.ovc-t b{font-size:19px}}
+
+/* ---- Nút nổi: Zalo VN · Telegram · Gọi KH · Gọi VN ---- */
+.fab .fbd{position:absolute;right:-5px;bottom:-5px;z-index:3;display:block;width:24px;height:17px;border-radius:4px;overflow:hidden;pointer-events:none;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.35)}
+.fab .fbd .fi{display:block;margin:0;width:100%;height:100%;border-radius:0;box-shadow:none}
+.fab .z .fbd{bottom:-5px}
+.fab .fab-kh{background:linear-gradient(135deg,#3f6bff,#0a2a9e)}
+.fab .fab-kh:before{border-color:#3f6bff!important;animation-delay:1.3s!important}
+@media(min-width:701px){.fab a:hover .t{max-width:240px}}
+@media(max-height:560px){.fab{gap:7px}.fab a{height:44px;min-width:44px}.fab .ico{width:38px;height:38px;font-size:19px}.fab .fbd{width:19px;height:13px}}
+
+/* ---- Hero trang chủ: 2 thẻ hotline ---- */
+.pc{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:12px;margin-bottom:26px}
+.pc .pc-i{display:flex;align-items:center;gap:12px;padding:9px 22px 9px 9px;border-radius:99px;background:var(--cd);border:1px solid var(--bd);color:var(--tx);margin:0;font-size:inherit;box-shadow:0 14px 30px -12px rgba(150,6,20,.4);transition:transform .3s,box-shadow .3s}
+.pc .pc-i:hover{transform:translateY(-3px);box-shadow:0 20px 36px -12px rgba(150,6,20,.5)}
+.pc .pc-i.kh{box-shadow:0 14px 30px -12px rgba(11,59,214,.45)}
+.pc .pc-i.kh:hover{box-shadow:0 20px 36px -12px rgba(11,59,214,.55)}
+.pc .pc-ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;background:linear-gradient(135deg,var(--r),var(--r2));animation:mring 2.2s ease-in-out infinite}
+.pc .pc-i.kh .pc-ic{background:linear-gradient(135deg,#2f63ff,var(--khb2))}
+.pc .pc-ic svg{width:100%;height:100%;padding:13px;border-radius:0;background:none;color:#fff}
+.pc .pc-t small{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mu);white-space:nowrap}
+.pc .pc-t b{display:block;margin-top:1px;font-size:clamp(19px,1.7vw,26px);font-weight:800;line-height:1.15;color:var(--r);white-space:nowrap}
+.pc .pc-i.kh .pc-t b{color:var(--kh)}
+.pc .fi{margin:0;width:22px;height:15px;flex:none}
+.pc .fi svg{width:100%;height:100%;padding:0;border-radius:0;background:none}
+@media(max-width:700px){.pc{grid-template-columns:1fr;gap:10px;width:calc(100% - 62px)}.pc .pc-i{width:100%;padding-right:14px}.pc .pc-t small{white-space:normal;font-size:11px;letter-spacing:.03em;line-height:1.25;align-items:flex-start}.pc .pc-t small .fi{margin-top:1px}.pc .pc-t b{font-size:clamp(18px,5.4vw,22px)}}
+
+/* ---- Trang liên hệ: thẻ KH xanh dương, Zalo xanh Zalo ---- */
+.ca.kh{background:linear-gradient(135deg,#2f63ff,#0a2a9e);border-color:rgba(190,210,255,.75)}
+.ca.zl{background:linear-gradient(135deg,#2f8bff,#0050d6);border-color:rgba(190,220,255,.75)}
+.ca.kh:hover{background:#fff;color:var(--khb2)}
+.ca.zl:hover{background:#fff;color:#0050d6}
+.ca.kh .cio{color:var(--khb2)}
+.ca.zl .cio{color:#0050d6}
+.ca.kh:hover .cio{background:var(--khb);color:#fff}
+.ca.zl:hover .cio{background:var(--zlb);color:#fff}
+.ca small{display:flex;align-items:center;gap:8px}
+.ca small .fi{margin:0;width:24px;height:17px}
+
+/* ---- Footer ---- */
+.fl .fi{vertical-align:-3px}
+
+/* =====================================================================
+   v12: Căn chỉnh lại header hotline + cụm nút nổi (Zalo · Telegram · KH · VN)
+   ===================================================================== */
+
+/* ---- Header: 2 hotline xếp dọc, bằng nhau, thẳng cột (mọi kích cỡ màn hình) ---- */
+.hl{display:grid;grid-template-columns:auto;gap:5px;flex:none;margin-left:auto;margin-right:0;align-items:center}
+.hl-a{display:grid;grid-template-columns:27px auto 1fr;align-items:center;column-gap:8px;width:auto;height:auto;padding:4px 16px 4px 5px;border-radius:99px;justify-content:start;font-variant-numeric:tabular-nums}
+.hl-a .fi{position:static;grid-column:1;width:27px;height:19px;border-radius:4px;box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+.hl-a svg.i{display:none}
+.hl-a .hl-c{display:block;grid-column:2;padding:0 8px 0 0;border-right:1px solid rgba(255,255,255,.4);text-align:center;min-width:24px}
+.hl-a .hl-n{display:block;grid-column:3;white-space:nowrap}
+@media(min-width:1041px){.nav>nav.m{margin-left:auto;margin-right:auto}}
+
+/* Mobile/tablet: vẫn hiện SỐ ĐIỆN THOẠI (cờ + số), 2 hàng gọn bên cạnh nút menu */
+@media(max-width:1040px){
+  .hl{margin-left:auto;margin-right:2px;gap:4px}
+  .hl-a,header.scr .hl-a{grid-template-columns:22px auto;column-gap:7px;width:auto;height:auto;padding:3px 12px 3px 4px;border-radius:99px;font-size:13px;letter-spacing:0}
+  .hl-a .hl-n,.hl-a .hl-c{display:block}
+  .hl-a .hl-c{display:none}
+  .hl-a .hl-n{grid-column:2}
+  .hl-a .fi{position:static;width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+}
+@media(max-width:700px){.hl-a{width:auto;height:auto}.hl{gap:4px}}
+@media(max-width:359px){.hl-a,header.scr .hl-a{font-size:12px;padding-right:9px;column-gap:5px}.hl-a .fi{width:19px;height:13px}.hl-a,header.scr .hl-a{grid-template-columns:19px auto}}
+
+/* ---- Nút nổi: cùng kích thước, cùng 1 cột, cách đều nhau ---- */
+.fab{right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));gap:12px;align-items:center;width:58px}
+.fab a,.fab .tp{width:58px;height:58px;min-width:58px;padding:0;margin:0;border-radius:50%;justify-content:center;border:3px solid #fff;box-shadow:0 8px 22px rgba(0,0,0,.28);transform:none}
+.fab a:hover{transform:scale(1.07)}
+.fab .ico,.fab .tp .ico{width:52px;height:52px;flex:none;display:grid;place-items:center;font-size:22px}
+.fab .tp{height:58px;min-width:58px}
+.fab .tp .ico{width:52px;height:52px}
+.fab .z .ico{font-size:15px;letter-spacing:-.02em}
+.fab .z .ico:after{right:4px;top:4px}
+.fab .tg .ico svg{margin-right:2px}
+.fab .c .ico svg,.fab .ico svg.i{width:25px;height:25px}
+/* sóng lan toả: đồng bộ hình tròn */
+.fab .z:before,.fab .c:before,.fab .tg:before{inset:-3px;border-radius:50%}
+/* cờ nhỏ ở góc: chỉ nút gọi KH/VN; Zalo không có cờ */
+.fab .fbd{right:-6px;bottom:-6px;width:24px;height:17px}
+/* nhãn mở rộng khi rê chuột (desktop): bung sang trái, không làm lệch cột */
+.fab a .t{position:absolute;right:calc(100% + 10px);top:50%;transform:translate(8px,-50%);max-width:none;padding:9px 14px;border-radius:99px;background:#1b1416;color:#fff;font-size:14px;font-weight:700;line-height:1;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,transform .25s;white-space:nowrap}
+.fab a:hover .t{max-width:none;padding:9px 14px;opacity:1;visibility:visible;transform:translate(0,-50%)}
+.fab .tip{right:72px;bottom:auto;top:-8px;transform-origin:100% 100%}
+.fab .tip:not(.show){transform:translateX(16px) scale(.9)}
+@media(max-width:700px){
+  .fab{right:10px;gap:10px;width:52px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+  .fab a,.fab .tp{width:52px;height:52px;min-width:52px}
+  .fab .ico,.fab .tp .ico{width:46px;height:46px}
+  .fab .z .ico{font-size:13.5px}
+  .fab .c .ico svg,.fab .ico svg.i{width:23px;height:23px}
+  .fab .fbd{width:21px;height:15px;right:-5px;bottom:-5px}
+  .fab a .t,.fab a:hover .t{display:none}
+  .fab .tip{right:64px}
+}
+@media(max-height:560px){.fab{gap:7px}.fab a,.fab .tp{width:44px;height:44px;min-width:44px}.fab .ico,.fab .tp .ico{width:38px;height:38px}}
+/* chấm online của Zalo: đặt ở góc nút, không đè lên chữ */
+.fab .z .ico:after{display:none}
+.fab .z:after{content:"";position:absolute;right:-1px;top:-1px;width:14px;height:14px;border-radius:50%;background:#2ee66b;border:2.5px solid #fff;z-index:3}
+@media(max-width:700px){.fab .z:after{width:13px;height:13px}}
+
+/* =====================================================================
+   v13: Header hotline kiểu mới (1 thẻ gọn, 2 dòng) + mobile ẩn, đưa lên đầu menu
+   ===================================================================== */
+.hl{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;row-gap:0;align-items:center;flex:none;margin-left:auto;margin-right:0;padding:7px 18px 7px 8px;border-radius:18px;background:var(--cd,#fff);border:1px solid var(--bd);box-shadow:0 8px 22px rgba(60,0,8,.10);position:relative}
+.hl:before{content:"";grid-row:1/3;grid-column:1;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--r),var(--r2)) center/100% no-repeat;position:relative;
+  -webkit-mask:none;mask:none}
+.hl:after{content:"";position:absolute;left:8px;top:50%;width:42px;height:42px;margin-top:-21px;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E") center/20px no-repeat}
+.hl-a,header.scr .hl-a{display:flex;align-items:center;gap:8px;grid-column:2;padding:3px 0;width:auto;height:auto;border-radius:0;background:none!important;box-shadow:none!important;color:var(--tx);font-size:clamp(14px,1.05vw,17px);font-weight:800;letter-spacing:.01em;transform:none}
+.hl-a+.hl-a{border-top:1px dashed var(--bd);margin-top:1px;padding-top:4px}
+.hl-a .fi{position:static;width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+.hl-a .hl-c{display:block;border:0;padding:0;min-width:0;opacity:1;font-size:.72em;letter-spacing:.08em;padding:2px 6px;border-radius:6px}
+.hl-a.vn .hl-c{background:rgba(216,15,30,.1);color:var(--r)}
+.hl-a.kh .hl-c{background:rgba(11,59,214,.1);color:var(--kh)}
+.hl-a .hl-n{display:block;grid-column:auto}
+.hl-a.vn .hl-n{color:var(--r)}
+.hl-a.kh .hl-n{color:var(--kh)}
+.hl-a:hover{transform:none;opacity:.8}
+.hl-a svg.i{display:none}
+/* Mobile / tablet: ẩn hotline trên header (đã có trong menu + nút nổi) */
+@media(max-width:1040px){.hl{display:none}}
+
+/* Menu mobile: khối liên hệ nhanh nằm trên cùng, ngay dưới dòng khẩu hiệu */
+.ov .mh{order:-2}
+.ov .ovc{order:-1;margin-top:0;margin-bottom:14px;padding-bottom:0}
+header.scr .hl{padding:4px 16px 4px 6px;column-gap:10px;border-radius:16px}
+header.scr .hl:before{width:34px;height:34px}
+header.scr .hl:after{left:6px;width:34px;height:34px;margin-top:-17px;background-size:17px}
+header.scr .hl-a{padding:1px 0;font-size:clamp(13px,.95vw,15.5px)}
+header.scr .hl-a+.hl-a{padding-top:2px}
